@@ -28,4 +28,4 @@ Creates a mesh using pre-defined vertex data.
 Texture coordinates provided in `vertices[X].TextureCoordinate` must be `>= 0` and `<= 1` in order to be considered valid.
 
 ## Drawing
-Drawing a mesh is as simple as calling `Draw()` on the `Mesh` instance.  Meshes can be reused infinitely, so it's advised that you cache the `Mesh`es you create, since GraphicsLib won't do it for you.
+Drawing a mesh is as simple as calling `Draw()` on the `Mesh` instance.  Meshes can be reused infinitely, so it's advised that you cache the `Mesh` instances you create, since GraphicsLib won't do it for you.

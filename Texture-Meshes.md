@@ -13,7 +13,7 @@ That's where GraphicsLib's `Mesh` class comes into play.  `Mesh` allows full con
 
 # Usage
 ## Constructors
-`Mesh` provides two constructors to create the `Mesh` instance, listed below:
+`Mesh` provides a few constructors to create the `Mesh` instance, listed below:
 
 ### Mesh(Texture2D texture, Vector2[] positions, Vector2[] textureCoords, Color color, Effect shader = null)
 Creates a mesh where each vertex uses the same color.  

@@ -4,6 +4,6 @@ This mod is designed to help simplify the creation of GPU primitives, texture me
 
 Listed below are some pages which go over the main features of the mod:
 
-- GPU Primitives
+- [[GPU Primitives|GPU-Primitives]]
 - Texture Meshes
 - Support via Mod.Call

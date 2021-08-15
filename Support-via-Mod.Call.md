@@ -69,3 +69,22 @@ Retrieves the `Mesh` instance whose `ID` matches `id`, then attempts to find the
 - `field == "color"` and `value` is a `Color` instance
 
 If the critera were met and `slot` is within the bounds of the mesh's vertex data, the cooresponding data is modified.  Otherwise, an exception is thrown.
+
+## Mod.Call("Translate Mesh", int id, Vector2 offset)
+Retrieves the `Mesh` instance whose `ID` matches `id`, then translates all of its vertices by `offset`.
+
+## Mod.Call("Rotate Mesh", int id, Vector2 rotationOrigin, float radians)
+Retrieves the `Mesh` instance whose `ID` matches `id`, then revolves its vertices around the ABSOLUTE coordinate `rotationOrigin` by `radians` radians.
+
+## Mod.Call("Scale Mesh", int id, float scale, Vector2 scaleCenter, float scaleAxesDirection)
+Retrieves the `Mesh` instance whose `ID` matches `id`, then scales the mesh by the `scale` factor, using `scaleCenter` as the anchor point (all points move away from or towards it) and `scaleAxesDirection` as the direction where the X-axis of scaling lies.
+
+For meshes that have been rotated via `Mod.Call("Rotate Mesh")` or `mesh.ApplyRotation()`, it is recommended to pass in how much the mesh has been rotated by into `scaleAxesDirection`.
+
+## Mod.Call("Scale Mesh", int id, Vector2 scale, Vector2 scaleCenter, float scaleAxesDirection)
+Retrieves the `Mesh` instance whose `ID` matches `id`, then scales the mesh by the `scale` factor, using `scaleCenter` as the anchor point (all points move away from or towards it) and `scaleAxesDirection` as the direction where the X-axis of scaling lies.
+
+For meshes that have been rotated via `Mod.Call("Rotate Mesh")` or `mesh.ApplyRotation()`, it is recommended to pass in how much the mesh has been rotated by into `scaleAxesDirection`.
+
+## Mod.Call("Reset Mesh", int id)
+Retrieves the `Mesh` instance whose `ID` matches `id`, then resets its vertices to their original values.

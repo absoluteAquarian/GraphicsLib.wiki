@@ -27,6 +27,21 @@ Texture coordinates provided in `textureCoords` must be `>= 0` and `<= 1` in ord
 Creates a mesh using pre-defined vertex data.  
 Texture coordinates provided in `vertices[X].TextureCoordinate` must be `>= 0` and `<= 1` in order to be considered valid.
 
+### Mesh(Texture2D texture, VertexPositionColorTexture[] vertices, int[] indices, Effect shader = null)
+Creates a mesh using pre-defined vertex data and index data.  
+The length of `vertices` does not have to match the length of `indices`.  
+Texture coordinates provided in `vertices[X].TextureCoordinate` must be `>= 0` and `<= 1` in order to be considered valid.
+
+### Mesh(Texture2D texture, Vector2[] positions, Vector2[] textureCoords, Color color, int[] indices, Effect shader = null)
+Creates a mesh where each vertex uses the same color.  
+The mesh will have pre-defined index data.    
+Texture coordinates provided in `textureCoords` must be `>= 0` and `<= 1` in order to be considered valid.
+
+### Mesh(Texture2D texture, Vector2[] positions, Vector2[] textureCoords, Color[] colors, int[] indices, Effect shader = null)
+Creates a mesh where each vertex is assigned its own color.  
+The mesh will have pre-defined index data.    
+Texture coordinates provided in `textureCoords` must be `>= 0` and `<= 1` in order to be considered valid.
+
 ## Drawing
 Drawing a mesh is as simple as calling `Draw()` on the `Mesh` instance.  Meshes can be reused infinitely, so it's advised that you cache the `Mesh` instances you create, since GraphicsLib won't do it for you.
 

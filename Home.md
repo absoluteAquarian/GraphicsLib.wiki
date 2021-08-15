@@ -7,3 +7,5 @@ Listed below are some pages which go over the main features of the mod:
 - [[GPU Primitives|GPU-Primitives]]
 - [[Texture Meshes|Texture-Meshes]]
 - [[Support via Mod.Call|Support-via-Mod.Call]]
+
+Need to report a bug?  Go to my mod hub Discord server and report it there:  https://discord.gg/FemPG7eev4

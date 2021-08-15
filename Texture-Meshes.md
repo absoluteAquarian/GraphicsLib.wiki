@@ -29,3 +29,15 @@ Texture coordinates provided in `vertices[X].TextureCoordinate` must be `>= 0` a
 
 ## Drawing
 Drawing a mesh is as simple as calling `Draw()` on the `Mesh` instance.  Meshes can be reused infinitely, so it's advised that you cache the `Mesh` instances you create, since GraphicsLib won't do it for you.
+
+## Manipulation
+**Translation:** Meshes can be moved via `mesh.ApplyTranslation(Vector2 offset)`.  
+This method moves all vertices by the `offset` provided.
+
+**Rotation:** Meshes can be rotated around an ABSOLUTE coordinate via `mesh.ApplyRotation(Vector2 rotationOrigin, float radians)`.  
+This method revolves all vertices around `rotationOrigin` by `radians` radians.
+
+**Scaling:** Meshes can be stretched/squished via `mesh.ApplyScale(float scale, Vector2 scaleCenter, float? scaleAxesDirection = null)`  
+or `mesh.ApplyScale(Vector2 scale, Vector2 scaleCenter, float? scaleAxesDirection = null)`.  
+These methods stretch or squish the mesh, using `scaleCenter` as the anchor point, by the `scale` factor.  
+`scaleAxesDirection` corresponds to the "angle" the X-axis of scaling will use.  It is recommended to pass in how much the mesh has been rotated by into `scaleAxesDirection`, though it defaults to `0` (the standard axes).

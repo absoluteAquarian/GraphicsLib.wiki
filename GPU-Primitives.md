@@ -4,6 +4,8 @@ In the GraphicsLib mod, all `Vector2`s are screen coordinates, so keep that in m
 
 GPU primitives drawing is handled by the `GraphicsLib.Primitives.PrimitivesDrawing` class.
 
+For user convenience, the `Vector2`s in the `PrimitiveDrawing` methods are in **world coordinates**.
+
 # Primitives Lines
 ## PrimitiveDrawing.DrawLineStrip(Vector2[] points, Color color)
 Draws a continuous set of lines connected end-to-end with a single color.
